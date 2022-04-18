@@ -12,31 +12,31 @@
 
 **extends**: indica a superclasse que a subclasse está estendendo ( a subclass  `"filho"` está puxando da superclass superior `"Pai"`);
 
->**For:**
+**For:**
 Estrutura de repetição. Executa um laço de repetição(loop), até a condição ser atendida, e apenas vai sair desse loop quando a condição  falsa.
 
 ***
 
->**Getter(Get):**
+**Getter(Get):**
 Utilizado para obter um valor de um atributo, ou seja, recuperar um valor que foi atribuído para uma classe, método que é utilizando para atribuir um dado é o "setter". Assim, a função "get" serve para importar um valor de outra classe, sendo possível que outra classe consiga ler o valor da variável. Esse método sempre importará um valor.
 
 ***
 
->Herança**
+**Herança**
 É a capacidade de idealizar de idealizar um objeto baseado em outro objeto, ou seja, se a classe principal(pai) existir atributos e métodos, eles vão ser estendidos para uma novo objeto(filho), por exemplo, uma pessoa falecida que deixou um conjunto de bens aos seus sucessores.
 
 ***
 
-> **int**
+**int**
 Um tipo de variável utilizada para armazenar somente números inteiros na memória do PC.
 
 ***
 
- **JFrame:**
+**JFrame:**
 
 ***
 
->**JOptionPane**
+**JOptionPane**
 Uma classe que permite a criação de uma caixa de diálogo básica que pode escrever um valor(JOptionPane.showInputDialog(null)), que seria pedir um valor para o usuário, ou ela apenas ler uma informação(JOptionPane.showMessageDialog(null)), que seria mostrar um elemento.
 
 ***
