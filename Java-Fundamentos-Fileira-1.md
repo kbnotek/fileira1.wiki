@@ -63,7 +63,7 @@ Uma classe que permite a criação de uma caixa de diálogo básica que pode esc
 
 **URI**: Classe JAVA.NET.URI – esta classe fornece método para criar instancia de URI `Identificador Uniforme de Recursos` de seus componentes ou analisando a forma de string desses componentes, para acessar e recuperar diferentes componentes de uma instancia de URI. 
 
-**Vetores**: ão estruturas de dados cujas variáveis indexadas representam um conjunto de valores do mesmo tipo. No java os vetores são objetos e  como tal é necessário alocação de memória. 
+**Vetores**: são estruturas de dados cujas variáveis indexadas representam um conjunto de valores do mesmo tipo. No java os vetores são objetos e  como tal é necessário alocação de memória. 
 
 **While**: o While no Java, que significa repetição em português, é usado para construir uma estrutura de repetição, ou seja um loop, enquanto uma expressão booleana for verdadeira ou falsa. 
 
